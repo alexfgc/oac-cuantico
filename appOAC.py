@@ -21,7 +21,8 @@ Dependencias: ver requirements.txt al final del fichero
 import time
 import numpy as np
 import streamlit as st
-from scipy.special import eval_hermite, factorial, eval_laguerre
+from scipy.special import eval_hermite, eval_laguerre
+from math import factorial
 import plotly.graph_objects as go
 
 # ═══════════════════════════════════════════════════════════════════════════
